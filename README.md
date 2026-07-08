@@ -70,10 +70,10 @@ I am a senior software engineer with hands on web developing and AI enthusiast w
 
 ### 💼 Work Experience:
 - **Junior AI Engineer**
-- **Software Engineer at Nestlé**
-- **Senior WordPress Developer at Neutlex media agency**
-- **WordPress Developer Developer at Bfound Association**
-- **WordPress Developer Developer at Integrity Corporation**
+- **Senior Software Engineer at Nestlé**
+- **Senior CMS Developer at Neutlex media agency**
+- **CMS Developer at Bfound Association**
+- **CMS Developer Developer at Integrity Corporation**
 
 
 ### 📊 GitHub Stats:

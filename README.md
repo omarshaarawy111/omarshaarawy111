@@ -21,6 +21,7 @@ I am a senior software engineer with hands on web developing and AI enthusiast w
 ![WordPress](https://img.shields.io/badge/-WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ![Shopify](https://img.shields.io/badge/-Shopify-95BF47?style=for-the-badge&logo=shopify&logoColor=white)
 ![Drupal](https://img.shields.io/badge/-Drupal-0077C8?style=for-the-badge&logo=drupal&logoColor=white)
+![Magento](https://img.shields.io/badge/-Magento-E57307?style=for-the-badge&logo=magento&logoColor=white)
 ![AVR](https://img.shields.io/badge/-AVR-EE2C2C?style=for-the-badge&logoColor=white)
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 

@@ -27,15 +27,18 @@ I am a senior software engineer with hands on web developing and AI enthusiast w
 
 ### 🤖 LLMs & AI Engineering
 
-![Classical Machine Learning](https://img.shields.io/badge/-Classical%20Machine%20Learning-0A192F?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Natural Language Processing (NLP)](https://img.shields.io/badge/-NLP-48A9A6?style=for-the-badge&logo=spaCy&logoColor=white)
+![Frontier & Open Source Models](https://img.shields.io/badge/-Frontier%20%26%20Open%20Source%20Models-000000?style=for-the-badge&logo=meta&logoColor=white)
+![Fine-Tuning & QLoRA](https://img.shields.io/badge/-Fine--Tuning%20%26%20QLoRA-FF6F00?style=for-the-badge&logo=pytorch&logoColor=white)
+![Agentic AI](https://img.shields.io/badge/-Agentic%20AI-7F00FF?style=for-the-badge&logoColor=white)
 ![Large Language Models](https://img.shields.io/badge/-LLMs-000000?style=for-the-badge&logo=openai&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/-HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Transformers](https://img.shields.io/badge/-Transformers-0055FF?style=for-the-badge&logo=huggingface&logoColor=white)
 ![LangChain](https://img.shields.io/badge/-LangChain-0E76A8?style=for-the-badge&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/-Prompt%20Engineering-7F00FF?style=for-the-badge&logoColor=white)
-![Vector Databases](https://img.shields.io/badge/-Vector%20DBs-333333?style=for-the-badge&logo=postgresql&logoColor=white)
 ![RAG](https://img.shields.io/badge/-RAG-FF6F00?style=for-the-badge&logoColor=white)
+![Vector Databases](https://img.shields.io/badge/-Vector%20DBs-333333?style=for-the-badge&logo=postgresql&logoColor=white)
+![Natural Language Processing (NLP)](https://img.shields.io/badge/-NLP-48A9A6?style=for-the-badge&logo=spaCy&logoColor=white)
+![Classical Machine Learning](https://img.shields.io/badge/-Classical%20Machine%20Learning-0A192F?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/-Prompt%20Engineering-7F00FF?style=for-the-badge&logoColor=white)
 
 
 ### 🧠 Workflow Automation & Integrations
@@ -46,14 +49,16 @@ I am a senior software engineer with hands on web developing and AI enthusiast w
 ![Zapier](https://img.shields.io/badge/-Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white)
 ![Make](https://img.shields.io/badge/-Make.com-5C2D91?style=for-the-badge&logo=make&logoColor=white)
 ![Webhooks](https://img.shields.io/badge/-Webhooks-111111?style=for-the-badge&logoColor=white)
-![API Integrations](https://img.shields.io/badge/-API%20Integrations-0366D6?style=for-the-badge&logoColor=white)
+![API Integrations](https://img.shields.io/badge/-API%20Integrations-0366D6?style=for-the-badge&logo=checkpoint&logoColor=white)
 
 
-### 🧱 Software Production & Deployment
+### 🧱 Software Production, MLOps & Deployment
 
+![Weights & Biases](https://img.shields.io/badge/-Weights%20%26%20Biases-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Gradio](https://img.shields.io/badge/-Gradio-FFD21E?style=for-the-badge&logoColor=black)
 
 
 #### ☁️ Cloud & Infrastructure
@@ -83,8 +88,7 @@ I am a senior software engineer with hands on web developing and AI enthusiast w
 
 ### 🔍 Skills in Focus:
 
-- Currently learning [AI](#) .
-
+- Advanced Large Language Model Fine-Tuning and Agentic Workflow Architectures.
 
 
 ### 📫 How to reach me:
@@ -93,7 +97,3 @@ I am a senior software engineer with hands on web developing and AI enthusiast w
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-shaarawy-09b877205/)
 [![Behance](https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/omarshaarawy11)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100089393515157)
-
-
-
-

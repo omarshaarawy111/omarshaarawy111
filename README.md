@@ -47,9 +47,6 @@ I am a senior software engineer with hands on web developing and AI enthusiast w
 ![Automation](https://img.shields.io/badge/-Automation-4CAF50?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Selenium](https://img.shields.io/badge/-Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![n8n](https://img.shields.io/badge/-n8n-FF6F61?style=for-the-badge&logo=n8n&logoColor=white)
-![Zapier](https://img.shields.io/badge/-Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white)
-![Make](https://img.shields.io/badge/-Make.com-5C2D91?style=for-the-badge&logo=make&logoColor=white)
-![Webhooks](https://img.shields.io/badge/-Webhooks-111111?style=for-the-badge&logoColor=white)
 ![API Integrations](https://img.shields.io/badge/-API%20Integrations-0366D6?style=for-the-badge&logo=checkpoint&logoColor=white)
 
 
